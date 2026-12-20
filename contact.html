@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post a project | Workline</title>
+<meta name="description" content="Send a project brief to Workline and get a reply within one working day.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="34" height="34"><span>Workline</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <nav aria-label="Main">
+      <ul id="menu" class="menu"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="freelancers.html">Freelancers</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head"><div class="wrap"><h1>Post a project</h1><p class="lead">Fill in the form and we will reply within one working day.</p></div></section>
+<section class="section"><div class="wrap contact-grid">
+  <form id="contact-form" novalidate>
+    <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required><p class="err" id="err-name" role="alert"></p></div>
+    <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><p class="err" id="err-email" role="alert"></p></div>
+    <div class="field"><label for="type">What do you need?</label>
+      <select id="type" name="type" required>
+        <option value="">Choose one</option>
+        <option>Website or app</option><option>Design</option><option>Writing</option><option>Marketing</option>
+        <option>Video editing</option><option>Virtual assistant</option><option>Join as a freelancer</option>
+      </select><p class="err" id="err-type" role="alert"></p></div>
+    <div class="field"><label for="budget">Budget in PKR (optional)</label><input id="budget" name="budget" type="text" inputmode="numeric" placeholder="For example 30000"></div>
+    <div class="field"><label for="message">Tell us about the project</label><textarea id="message" name="message" rows="5" required></textarea><p class="err" id="err-message" role="alert"></p></div>
+    <button class="btn btn-navy" type="submit">Send brief</button>
+    <p class="ok" id="form-ok" role="status" hidden>Thanks, we got your brief and will reply within one working day.</p>
+  </form>
+  <aside class="info">
+    <h2>Other ways to reach us</h2>
+    <ul class="plain">
+      <li><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> hello@workline.example</li>
+      <li><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +92 300 0000000</li>
+      <li><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Rawalpindi, Pakistan</li>
+      <li><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> Monday to Saturday, 10am to 7pm</li>
+    </ul>
+  </aside>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="" width="34" height="34"><span>Workline</span></a>
+      <p>A small agency that matches your project with a vetted freelancer and stays on it until it ships.</p>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="freelancers.html">Freelancers</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div>
+      <h3>Talk to us</h3>
+      <ul class="plain">
+        <li><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> hello@workline.example</li>
+        <li><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> +92 300 0000000</li>
+        <li><svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Rawalpindi, Pakistan</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">&copy; <span id="year">2026</span> Workline. Student project, all names and numbers are made up.</div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
