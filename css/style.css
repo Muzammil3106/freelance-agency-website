@@ -193,12 +193,55 @@ input.bad,select.bad,textarea.bad{border-color:#b3261e}
 .foot-grid .brand{color:#fff}
 @media (max-width:900px){.hero-visual{min-height:380px}.hero-art{right:0;width:100%}.steps li:nth-child(even),.quotes blockquote:nth-child(2){transform:none}}
 @media (max-width:720px){.hero{border-radius:0 0 32px 32px}.hero-visual{min-height:340px}.brief{position:relative;transform:none;margin-top:230px;width:100%}.hero-art{top:-10px;max-width:340px;left:50%;right:auto;transform:translateX(-50%)}}
-@media (min-width:901px){
-.hero-visual{min-height:500px}
-.hero-art{top:120px;right:-50px;width:560px;max-width:none}
-.brief{top:0;bottom:auto;left:0;width:290px;padding:1.2rem;font-size:.95rem}
-.brief h2{font-size:1.15rem}
-}
-.chip.ok,.chip.wait{margin:0;padding:.15rem .7rem;border-radius:99px;font-size:.85rem}
-.meta{margin-top:auto}
-@media (max-width:720px){.nav-toggle{margin-left:auto}}
+
+/* v3 professional */
+:root{--navy:#0f2a47;--ink:#1c2733;--slate:#52606f;--mist:#eef3f8;--line:#d8e1ea;--sun:#f2a900;--teal:#0e7c86;
+--head:'Manrope','Segoe UI',Arial,sans-serif;--body:'Inter','Segoe UI',Arial,sans-serif}
+body{font-size:1rem;line-height:1.65}
+h1,h2,h3{font-weight:800;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,4.5vw,3.1rem)}
+.hero{border-radius:0;padding:4rem 0 4.5rem;background:linear-gradient(135deg,#0f2a47,#143b63)}
+.brief{transform:none;border-radius:12px;box-shadow:0 14px 34px rgba(0,0,0,.25)}
+.steps li,.person,.work,.svc,.info,.quotes blockquote{border-radius:12px}
+.steps li:nth-child(even),.quotes blockquote:nth-child(2){transform:none}
+.steps li{border:1px solid var(--line);background:#fff}
+.steps li::before{background:var(--navy);color:#fff}
+.person{background:#fff;border:1px solid var(--line);box-shadow:0 1px 3px rgba(15,42,71,.06)}
+.grid-3 .person:nth-child(2n){background:#fff}
+.person img{border-radius:12px;width:64px;height:64px}
+.work{background:#fff;border:1px solid var(--line)}
+.work img{border-radius:12px 12px 0 0}
+.svc{background:#fff;border:1px solid var(--line)}
+.quotes blockquote{background:#fff;border:1px solid var(--line);font-size:1rem}
+.quotes blockquote::before{display:none}
+.band,.page-head{border-radius:0;background-image:none}
+.band{background:var(--navy)}
+.info{background:var(--mist);border:1px solid var(--line)}
+.site-footer{background:#0a1c31}
+.service-list .icon{background:var(--mist);color:var(--navy)}
+.nav{display:flex}
+nav{display:flex;align-items:center;gap:.6rem}
+.nav-cta{padding:.55rem 1.1rem}
+.menu a[aria-current=page]{background:var(--mist);color:var(--navy);box-shadow:inset 0 -3px 0 var(--sun)}
+.trust{background:#fff;border-bottom:1px solid var(--line);padding:1.1rem 0}
+.trust ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem 2rem}
+.trust li{display:flex;gap:.45rem;align-items:center;font-weight:600;color:var(--navy);font-size:.95rem}
+.trust .icon{color:var(--teal)}
+.req{margin:.5rem 0 0}.req a{font-weight:600;color:var(--teal)}
+.person>div{display:flex;flex-direction:column;flex:1}
+.est{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin-top:1.4rem;align-items:start}
+.est-out{grid-column:1/-1;background:var(--mist);border:1px solid var(--line);border-radius:12px;padding:1.2rem 1.4rem;display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;align-items:center}
+.est-out p{margin:0;color:var(--slate)}
+.est-out strong{font-family:var(--head);font-size:1.5rem;color:var(--navy);flex:1;min-width:200px}
+.ok{background:#e3f4ec;color:#115c3c}
+.ok .send{display:flex;flex-wrap:wrap;gap:.6rem;margin:.6rem 0 0}
+.btn-line.dark{border-color:var(--navy);color:var(--navy)}
+.wa{position:fixed;right:16px;bottom:16px;z-index:60;display:inline-flex;gap:.5rem;align-items:center;background:#1f9d55;color:#fff;padding:.7rem 1.1rem;border-radius:99px;font-weight:600;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.wa:hover{background:#188246}
+@media (max-width:900px){.est{grid-template-columns:1fr}}
+@media (max-width:720px){.nav-cta{display:none}.hero{padding:2.8rem 0 3rem}}
+/* cleaner hero */
+.hero-art{display:none}
+.hero-visual{min-height:0}
+.brief,.brief{position:static;width:100%;max-width:380px;margin-left:auto;margin-top:0}
+@media (max-width:900px){.brief{margin-left:0;max-width:none}}

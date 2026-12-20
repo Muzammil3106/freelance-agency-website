@@ -52,13 +52,50 @@
       });
       var note = document.getElementById('form-ok');
       if (ok) {
+        if (window.buildSend) window.buildSend(form);
         note.hidden = false;
-        form.reset();
       } else {
         note.hidden = true;
         var first = form.querySelector('.bad');
         if (first) first.focus();
       }
     });
+  }
+})();
+
+(function () {
+  var WA_NUMBER = '923000000000'; // your WhatsApp number with country code, no plus sign
+  var NL = String.fromCharCode(10);
+  document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = 'https://wa.me/' + WA_NUMBER; });
+
+  window.buildSend = function (form) {
+    var v = function (n) { return form.elements[n].value.trim(); };
+    var msg = 'New project brief' + NL + 'Name: ' + v('name') + NL + 'Email: ' + v('email') + NL + 'Need: ' + v('type') + NL + 'Budget: ' + (v('budget') || 'not sure yet') + NL + NL + v('message');
+    document.getElementById('wa-send').href = 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
+    document.getElementById('mail-send').href = 'mailto:hello@workline.example?subject=' + encodeURIComponent('Project brief: ' + v('type')) + '&body=' + encodeURIComponent(msg);
+  };
+
+  var q = new URLSearchParams(location.search);
+  var f = document.getElementById('contact-form');
+  if (f) {
+    if (q.get('type')) f.elements.type.value = q.get('type');
+    if (q.get('budget')) f.elements.budget.value = q.get('budget');
+    if (q.get('freelancer')) f.elements.message.value = 'I would like to work with ' + q.get('freelancer') + '. ';
+  }
+
+  var est = document.getElementById('estimator');
+  if (est) {
+    var base = { 'Website or app': [25000, 60000], 'Design': [6000, 20000], 'Writing': [5000, 15000], 'Marketing': [15000, 40000], 'Video editing': [4000, 15000], 'Virtual assistant': [10000, 30000] };
+    var fmt = function (n) { return 'PKR ' + (Math.round(n / 500) * 500).toLocaleString('en-US'); };
+    var update = function () {
+      var svc = document.getElementById('e-svc').value;
+      var m = parseFloat(document.getElementById('e-scope').value) * parseFloat(document.getElementById('e-rush').value);
+      var lo = base[svc][0] * m, hi = base[svc][1] * m;
+      document.getElementById('e-range').textContent = fmt(lo) + ' to ' + fmt(hi);
+      document.getElementById('e-link').href = 'contact.html?type=' + encodeURIComponent(svc) + '&budget=' + Math.round(lo / 500) * 500;
+    };
+    est.addEventListener('change', update);
+    est.addEventListener('submit', function (e) { e.preventDefault(); });
+    update();
   }
 })();
